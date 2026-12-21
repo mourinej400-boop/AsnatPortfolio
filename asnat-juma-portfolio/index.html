@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    ASΝAT JUMA — PERSONAL PORTFOLIO
+    ---------------------------------------------------------------
+    This is the page structure (HTML). HTML describes the meaning
+    and order of the content; CSS controls its appearance; JavaScript
+    adds behaviour such as the mobile menu and contact-form handling.
+  -->
+  <meta charset="utf-8">
+  <!-- The viewport declaration makes the layout use the device width.
+       Without it, mobile browsers may render a desktop-sized page. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal portfolio of Asnat Juma — learning, creating and growing in technology.">
+  <meta name="theme-color" content="#f6f8f7">
+  <title>Asnat Juma | Personal Portfolio</title>
+
+  <!-- Preconnect helps the browser establish connections before font files
+       are requested. The page still has system-font fallbacks if Google Fonts
+       cannot be reached. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Keep the stylesheet and script in separate files. This separation
+       makes the project easier to maintain as it grows. -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Keyboard users can skip repeated navigation and go straight to content. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a class="logo" href="#top" aria-label="Asnat Juma home">ASNAT<span>.</span></a>
+
+      <!-- This button is only shown on smaller screens.
+           aria-expanded is updated by JavaScript to announce the menu state. -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link nav-contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: the first section introduces the portfolio owner and gives
+         visitors clear actions to explore projects or make contact. -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>WELCOME TO MY PORTFOLIO</p>
+          <h1 id="hero-title">Hello, I'm<br><span class="accent-text">Asnat Juma.</span></h1>
+          <p class="hero-description">
+            I am building my journey in technology and digital creativity.
+            This is my personal space to introduce myself, share what I learn,
+            and showcase the projects I create.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <p class="hero-note">Curious mind. Continuous learner. Future-focused.</p>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Replace this placeholder with Asnat's portrait.
+               Save the photo as assets/images/AsnatPhoto.jpg and update
+               the src below. Keep the alt text descriptive and factual. -->
+          <div class="photo-decoration photo-decoration-one" aria-hidden="true"></div>
+          <div class="photo-decoration photo-decoration-two" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img
+              class="portrait"
+              src="assets/images/AsnatPhoto.jpg"
+              alt="Portrait placeholder for Asnat Juma"
+              width="640"
+              height="760"
+            >
+          </div>
+          <div class="photo-caption">
+            <span class="caption-line" aria-hidden="true"></span>
+            <span>ASNAT JUMA · PERSONAL PORTFOLIO</span>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to the about section">SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="section section-light" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+          <h2 id="about-title">About <span class="accent-text">me.</span></h2>
+          <div class="heading-rule" aria-hidden="true"></div>
+        </div>
+        <div class="about-copy">
+          <p class="lead">My name is <strong>Asnat Juma</strong>. Welcome to my personal portfolio.</p>
+          <p>
+            This website is a starting point for sharing my journey,
+            experiences, and work. I will continue updating it as I learn
+            and complete new projects.
+          </p>
+          <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <p class="eyebrow">WHAT I AM DEVELOPING</p>
+          <h2 id="skills-title">My <span class="accent-text">skills.</span></h2>
+          <p class="section-intro">A few areas I am learning and working to improve.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Web development</h3>
+            <p>Learning how to build websites with clear structure, thoughtful styling, and interactive features.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">✦</div>
+            <h3>Problem solving</h3>
+            <p>Breaking challenges into smaller steps and finding practical ways to solve them.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">✎</div>
+            <h3>Creative thinking</h3>
+            <p>Exploring ideas and turning them into useful, clear, and thoughtful experiences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2 id="projects-title">My <span class="accent-text">projects.</span></h2>
+          <p class="section-intro">A selection of work and ideas. Add links when each project is ready to share.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">01</div>
+            <div class="project-content">
+              <p class="project-type">STARTER PROJECT</p>
+              <h3>Personal portfolio</h3>
+              <p>A simple website introducing me, my interests, and the work I create.</p>
+              <span class="project-tag">HTML · CSS · JavaScript</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">02</div>
+            <div class="project-content">
+              <p class="project-type">COMING SOON</p>
+              <h3>Your next project</h3>
+              <p>Use this space to explain a project you build and the problem it solves.</p>
+              <span class="project-tag">Add your technologies</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">03</div>
+            <div class="project-content">
+              <p class="project-type">COMING SOON</p>
+              <h3>Another idea</h3>
+              <p>Share what you created, what you learned, and what you would improve next.</p>
+              <span class="project-tag">Add your technologies</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">HAVE A QUESTION OR IDEA?</p>
+          <h2 id="contact-title">Let's work<br><span class="accent-text">together.</span></h2>
+          <p>Have a question, an opportunity, or simply want to say hello? Send me a message using the form.</p>
+          <p class="contact-small">This starter form opens your email application. It does not send or store messages on a server.</p>
+        </div>
+
+        <!-- A mailto form is suitable for a static beginner project.
+             For a production website, connect a secure backend or form service. -->
+        <form class="contact-form" id="contact-form">
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+          <button class="button button-primary form-submit" type="submit">Prepare message <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo footer-logo" href="#top">ASNAT<span>.</span></a>
+      <p>Designed and built with care by Asnat Juma.</p>
+      <p class="copyright">© <span id="current-year"></span> Asnat Juma. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
